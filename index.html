@@ -1,0 +1,1449 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The River Valley Resort</title>
+    <link rel="stylesheet" href="output.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+
+<body>
+    <!-- Topbar -->
+    <div class="topbar bg-[#23331C] scrollbar-width px-4 py-2 text-[#f4efe6] text-sm">
+        <div class="container mx-auto">
+            <div class="flex items-center justify-between gap-4 max-w-7xl mx-auto">
+                <a href="tel:+919633058444"><i class="fa fa-volume-control-phone mr-2" aria-hidden="true"></i><span>+91
+                        9633058444</span></a>
+                <span><i class="fa fa-star mr-2" aria-hidden="true"></i>Best Rate Guarantee</span>
+
+            </div>
+
+        </div>
+    </div>
+    <!-- header -->
+<header class="top-head sticky top-0 z-40 px-4 py-3 bg-[#efe2d2]/95 backdrop-blur-md border-b border-[#23331C]/10 shadow-sm">
+    <div class="container mx-auto">
+        <div class="flex items-center justify-between mx-auto max-w-7xl">
+
+            <!-- Brand Logo -->
+            <a href="#" class="flex items-center gap-2 sm:gap-3">
+                <img src="./images/logo.png" alt="The River Valley Logo" class="h-12 sm:h-14 w-auto">
+                <div>
+                    <h1 class="text-[#23331C] text-lg sm:text-xl font-medium leading-tight">The River Valley</h1>
+                    <span class="text-xs sm:text-sm text-[#23331C]/80">Resort • EST. 2026</span>
+                </div>
+            </a>
+
+            <!-- Desktop Navigation (Hidden below lg) -->
+            <ul class="hidden lg:flex items-center gap-6 text-[#23331C]">
+                <li class="list-item"><a href="#" class="hover:opacity-75">Home</a></li>
+                <li class="list-item"><a href="#about" class="hover:opacity-75">About</a></li>
+                <li class="list-item"><a href="#accommodations" class="hover:opacity-75">Accommodations</a></li>
+                <li class="list-item"><a href="#amenities" class="hover:opacity-75">Amenities</a></li>
+                <li class="list-item"><a href="#gallery" class="hover:opacity-75">Gallery</a></li>
+                <li class="list-item"><a href="#surroundings" class="hover:opacity-75">Surroundings</a></li>
+                <li class="list-item"><a href="#contact" class="hover:opacity-75">Contact</a></li>
+            </ul>
+
+            <!-- Desktop CTA Buttons (Hidden below lg) -->
+            <div class="hidden lg:flex items-center gap-4">
+                <a href="tel:+919633058444"
+                    class="px-4 py-1.5 text-[#23331C] border border-[#23331C] rounded-full transition hover:bg-[#23331C] hover:text-[#f4efe6]">
+                    <i class="fa fa-volume-control-phone mr-2" aria-hidden="true"></i>Call Us
+                </a>
+                <a href="https://wa.me/+918095039999" target="_blank" rel="noopener noreferrer"
+                    class="px-4 py-1.5 border border-[#23331C] rounded-full bg-[#23331C] text-[#f4efe6] transition hover:text-[#25d364]">
+                    <i class="fa fa-whatsapp mr-2 text-[#25d364]" aria-hidden="true"></i>WhatsApp
+                </a>
+            </div>
+
+            <!-- Mobile Hamburger Button (Visible below lg) -->
+            <button id="menu-toggle" aria-label="Toggle Menu"
+                class="lg:hidden text-[#23331C] text-2xl p-2 focus:outline-none">
+                <i id="menu-icon" class="fa fa-bars" aria-hidden="true"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden mt-4 pt-4 border-t border-[#23331C]/15 max-h-[75vh] overflow-y-auto">
+            <ul class="flex flex-col gap-3 text-[#23331C] font-medium">
+                <li><a href="#" class="block py-1.5 hover:opacity-75">Home</a></li>
+                <li><a href="#about" class="block py-1.5 hover:opacity-75">About</a></li>
+                <li><a href="#accommodations" class="block py-1.5 hover:opacity-75">Accommodations</a></li>
+                <li><a href="#amenities" class="block py-1.5 hover:opacity-75">Amenities</a></li>
+                <li><a href="#gallery" class="block py-1.5 hover:opacity-75">Gallery</a></li>
+                <li><a href="#surroundings" class="block py-1.5 hover:opacity-75">Surroundings</a></li>
+                <li><a href="#contact" class="block py-1.5 hover:opacity-75">Contact</a></li>
+            </ul>
+
+            <!-- Mobile CTA Buttons -->
+            <div class="flex flex-col sm:flex-row gap-3 mt-4 pb-2">
+                <a href="tel:+919633058444"
+                    class="text-center px-4 py-2 border border-[#23331C] rounded-full transition hover:bg-[#23331C] hover:text-[#f4efe6]">
+                    <i class="fa fa-volume-control-phone mr-2" aria-hidden="true"></i>Call Us
+                </a>
+                <a href="https://wa.me/+918095039999" target="_blank" rel="noopener noreferrer"
+                    class="text-center px-4 py-2 border border-[#23331C] rounded-full bg-[#23331C] text-[#f4efe6] transition hover:text-[#25d364]">
+                    <i class="fa fa-whatsapp mr-2 text-[#25d364]" aria-hidden="true"></i>WhatsApp
+                </a>
+            </div>
+        </div>
+    </div>
+</header>
+
+    <!-- home -->
+
+    <div id="carousel" class="relative w-full" data-carousel="slide">
+
+        <div class="relative h-64 sm:96 md:h-[600px] overflow-hidden bg-gray-200">
+            <!-- Slide 1 -->
+            <div class="hidden duration-700 ease-in-out" data-carousel-item="active">
+                <img src="/images/banner/1.png" class="absolute inset-0 w-full h-full object-cover" alt="Banner 1">
+            </div>
+            <!-- Slide 2 -->
+            <div class="hidden duration-700 ease-in-out" data-carousel-item="active">
+                <img src="/images/banner/2.png" class="absolute inset-0 w-full h-full object-cover" alt="Banner 1">
+            </div>
+            <!-- Slide 3 -->
+            <div class="hidden duration-700 ease-in-out" data-carousel-item="active">
+                <img src="/images/banner/3.png" class="absolute inset-0 w-full h-full object-cover" alt="Banner 1">
+            </div>
+
+
+
+
+        </div>
+
+        <button type="button" data-carousel-prev class="absolute top-0 left-0 z-30 h-full px-4 text-white">
+            ❮
+        </button>
+
+        <button type="button" data-carousel-next class="absolute top-0 right-0 z-30 h-full px-4 text-white">
+            ❯
+        </button>
+
+    </div>
+
+    <!-- About -->
+    <section id="about"
+        class="bg-[#f4f0e7] px-4 sm:px-6 lg:px-8 py-16 md:py-24 lg:py-28 pb-12 border-b border-[#23331C]/10">
+        <div class="container mx-auto max-w-7xl">
+            <div class="grid grid-cols-1 lg:grid-cols-12 items-center gap-10 lg:gap-12">
+
+                <!-- Images Column -->
+                <div class="lg:col-span-6 grid grid-cols-12 gap-3 sm:gap-4 items-start">
+                    <div class="col-span-7">
+                        <div
+                            class="overflow-hidden rounded-2xl sm:rounded-3xl shadow-lg border border-[#23331C]/10 aspect-[4/5]">
+                            <img src="/images/about/about-1.png"
+                                alt="The River Valley Resort exterior surrounded by coconut trees"
+                                class="w-full h-full object-cover hover:scale-105 transition-transform duration-700">
+                        </div>
+                    </div>
+                    <div class="col-span-5 space-y-3 sm:space-y-4 pt-4 sm:pt-8">
+                        <div
+                            class="overflow-hidden rounded-2xl sm:rounded-3xl shadow-lg border border-[#23331C]/10 aspect-[3/4]">
+                            <img src="/images/accomodation/1.png" alt="Wooden cabin and seating area in lush greenery"
+                                class="w-full h-full object-cover hover:scale-105 transition-transform duration-700">
+                            <!-- <img src="/images/about/about-2.png" alt="Wooden cabin and seating area in lush greenery"
+                                class="w-full h-full object-cover hover:scale-105 transition-transform duration-700"> -->
+                        </div>
+                        <div class="bg-[#23331C] rounded-2xl sm:rounded-3xl p-3.5 sm:p-5 shadow-md">
+                            <div class="text-xl sm:text-2xl lg:text-3xl font-bold text-[#b6a00e]">EST 2026</div>
+                            <p class="text-xs sm:text-sm leading-relaxed mt-1 text-[#f4efe6]">
+                                Curated boutique hospitality in Kozhikode with warm personal care.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Content Column -->
+                <div class="lg:col-span-6">
+                    <div
+                        class="title flex items-center gap-3 text-xs sm:text-sm tracking-wider font-bold text-[#b6a00e]">
+                        <span class="bg-[#b6a00e] w-8 h-[1px] inline-block"></span>
+                        <span>ABOUT THE PROPERTY</span>
+                    </div>
+
+                    <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold mt-4 text-[#23331C] leading-tight">
+                        Where Greenery Meets Unhurried Comfort
+                    </h2>
+
+                    <p class="text-[#23331C]/80 mt-4 text-sm sm:text-base leading-relaxed">
+                        Set amidst tranquil coconut groves and lush valley views in Kozhikode,
+                        <strong class="text-[#23331C]">The River Valley Resort</strong> (featured on <em>Booking.com as
+                            River Valley Home Stay</em>) offers an intimate escape designed for families, couples, and
+                        group retreats.
+                    </p>
+
+                    <p class="text-[#23331C]/80 mt-4 text-sm sm:text-base leading-relaxed">
+                        Whether you are unwinding in our 88 m² Villa with Private Pool, enjoying morning tea on a
+                        garden-view balcony, or swimming in our all-year rooftop indoor pool, every detail is
+                        thoughtfully crafted. Rather than automated checkout portals, we welcome you to speak or chat
+                        with us directly so we can tailor your stay.
+                    </p>
+
+                    <!-- Feature Cards -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4 pt-2 mt-6">
+                        <div class="bg-[#8e7a61]/10 p-4 rounded-2xl border border-[#23331C]/10">
+                            <h3 class="text-[#23331C] font-bold text-base">Private Villa & Suites</h3>
+                            <p class="text-[#23331C]/80 text-sm mt-1">Spacious rooms with private kitchens, balconies,
+                                AC, and lush garden views.</p>
+                        </div>
+                        <div class="bg-[#8e7a61]/10 p-4 rounded-2xl border border-[#23331C]/10">
+                            <h3 class="text-[#23331C] font-bold text-base">Rooftop & Private Pools</h3>
+                            <p class="text-[#23331C]/80 text-sm mt-1">Year-round indoor rooftop pool plus an exclusive
+                                private pool villa.</p>
+                        </div>
+                        <div class="bg-[#8e7a61]/10 p-4 rounded-2xl border border-[#23331C]/10">
+                            <h3 class="text-[#23331C] font-bold text-base">Pet-Friendly Warmth</h3>
+                            <p class="text-[#23331C]/80 text-sm mt-1">Pets are warmly welcomed on request at no
+                                additional charge.</p>
+                        </div>
+                        <div class="bg-[#8e7a61]/10 p-4 rounded-2xl border border-[#23331C]/10">
+                            <h3 class="text-[#23331C] font-bold text-base">Seamless Arrival</h3>
+                            <p class="text-[#23331C]/80 text-sm mt-1">Private check-in/out, free on-site parking, lift
+                                access, and 24-hr security.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Accommodations -->
+    <section id="accommodations"
+        class="bg-[#f4efe6] py-16 md:py-24 lg:py-28 px-4 sm:px-6 lg:px-8 pb-12 border-b border-[#23331C]/10">
+        <div class="container mx-auto max-w-7xl">
+            <div class="flex flex-col items-center space-y-4">
+                <div class="title flex items-center gap-3 text-xs sm:text-sm tracking-wider font-bold text-[#b6a00e]">
+                    <span class="bg-[#b6a00e] w-8 h-[1px] inline-block"></span>
+                    <span class="uppercase">Accommodation Portfolio</span>
+                    <span class="bg-[#b6a00e] w-8 h-[1px] inline-block"></span>
+                </div>
+                <h2 class="mt-4 text-3xl sm:text-4xl lg:text-5xl font-bold text-[#23331C] ">Villas, Suites & Group Stays
+                </h2>
+                <p class="mt-4 text-[#23331C]/80">Explore our six distinct living spaces below. Indicative tariffs are
+                    shared
+                    for your reference—tap <strong>Inquire on WhatsApp</strong> or <strong>Call</strong> on any stay to
+                    check dates directly with our host team.</p>
+            </div>
+            <div class="flex flex-wrap items-center justify-center gap-3 mt-8 mb-12" role="tablist"
+                aria-label="Filter Accommodations">
+                <button type="button" data-filter="all"
+                    class="filter-btn active px-5 py-2.5 rounded-full text-[#f4efe6] text-xs sm:text-sm font-semibold transition-all bg-[#23331C] shadow-sm">
+                    All Stays
+                </button>
+                <button type="button" data-filter="villa"
+                    class="filter-btn border border-[#23331C]/10 px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all bg-[#f4efe6] shadow-sm">
+                    Villa & Private Pool
+                </button>
+                <button type="button" data-filter="deluxe"
+                    class="filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all bg-[#f4efe6] border border-[#23331C]/10 shadow-sm">
+                    Deluxe & Family Suites
+                </button>
+                <button type="button" data-filter="dormitory"
+                    class="filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all bg-[#f4efe6] border border-[#23331C]/10 shadow-sm">
+                    Dormitory
+                </button>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Villa -->
+                <article data-category="villa"
+                    class="stay-card bg-[#F4EFE6] rounded-3xl overflow-hidden border border-[#f4efe6]/40 shadow-md hover:shadow-xl transition-all flex flex-col animate-card">
+                    <div class="relative aspect-[16/10] overflow-hidden">
+                        <img src="/images/accomodation/2.png" alt="img"
+                            class="w-full h-full object-cover hover:scale-105 transition-transform duration-700">
+                        <span
+                            class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-[#23331C] text-[#b6a00e] text-xs">Signature
+                            Entire Villa</span>
+                    </div>
+                    <div class="flex-1 flex flex-col justify-between space-y-5 p-6">
+                        <div class="space-y-3">
+                            <div class="flex items-start justify-between gap-2">
+                                <h3 class="text-2xl font-bold text-[#23331C] font-serif">
+                                    Villa with Private Pool
+                                </h3>
+                            </div>
+                            <div class="flex items-baseline gap-1.5">
+                                <span class="text-xs uppercase text-[#23331C]/65 font font-semibold"> Starting
+                                    From</span>
+                                <span class="text-xl font-bold text-[#23331C] font-serif">
+                                    &#8377; 4,500
+                                </span>
+                                <span class="text-xs text-[#23331C]/65">night (indicative)</span>
+                            </div>
+                            <p class="text-xs text-[#23331C]/80">
+                                <strong>Bedroom 2:</strong> 2 XL double bed, <strong>Living room:</strong>
+                                1 sofa bed
+                            </p>
+                            <div class="flex flex-wrap gap-1.5 pt-1">
+                                <span
+                                    class="px-2 5 py-1 rounded-lg bg-[#23331C]/10 text-[#23331C] text-[11px] font-medium">
+                                    Private Pool
+                                </span>
+                                <span
+                                    class="px-2 5 py-1 rounded-lg bg-[#23331C]/10 text-[#23331C] text-[11px] font-medium">
+                                    Private Kitchen
+                                </span>
+                                <span
+                                    class="px-2 5 py-1 rounded-lg bg-[#23331C]/10 text-[#23331C] text-[11px] font-medium">
+                                    Balcony & Garden View
+                                </span>
+                                <span
+                                    class="px-2 5 py-1 rounded-lg bg-[#23331C]/10 text-[#23331C] text-[11px] font-medium">
+                                    Washing Machine
+                                </span>
+                                <span
+                                    class="px-2 5 py-1 rounded-lg bg-[#23331C]/10 text-[#23331C] text-[11px] font-medium">
+                                    AC & Free WiFi
+                                </span>
+                            </div>
+                        </div>
+                        <div class="pt-4 border-t border-[#23331C]/10 flex items-center gap-2.5">
+                            <a href="https://wa.me/+918095039999" target="_blank"
+                                class="flex-1 inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl text-[#f4efe6] bg-[#23331C] border border-[#23331C] hover:bg-[#23331C]/80 text-xs font-semibold transition-all duration-700">
+                                <i class="fa fa-whatsapp text-[#25d364]" aria-hidden="true"></i> Inquire on WhatsApp
+                            </a>
+                            <a href="tel:+919633058444"
+                                class="px-4 py-2 rounded-xl border border-[#23331C]/20 text-[#23331C] hover:bg-[#efe2d2] transition-all duration-700">
+                                <i class="fa fa-phone" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+                <!-- Deluxe -->
+                <article data-category="villa"
+                    class="stay-card bg-[#F4EFE6] rounded-3xl overflow-hidden border border-[#f4efe6]/40 shadow-md hover:shadow-xl transition-all flex flex-col animate-card">
+                    <div class="relative aspect-[16/10] overflow-hidden">
+                        <img src="/images/accomodation/4.png" alt="img"
+                            class="w-full h-full object-cover hover:scale-105 transition-transform duration-700">
+                        <span
+                            class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-[#23331C] text-[#f4efe6] text-xs">Spacious
+                            Family Suite</span>
+                    </div>
+                    <div class="flex-1 flex flex-col justify-between space-y-5 p-6">
+                        <div class="space-y-3">
+                            <div class="flex items-start justify-between gap-2">
+                                <h3 class="text-2xl font-bold text-[#23331C] font-serif">
+                                    Family Garden Suite (47 m²)
+                                </h3>
+                            </div>
+                            <div class="flex items-baseline gap-1.5">
+                                <span class="text-xs uppercase text-[#23331C]/65 font font-semibold"> Tariff </span>
+                                <span class="text-xl font-bold text-[#23331C] font-serif">
+                                    Inquiry for Best Rate
+                                </span>
+                                <!-- <span class="text-xs text-[#23331C]/65">night (indicative)</span> -->
+                            </div>
+                            <p class="text-xs text-[#23331C]/80">
+                                Generously proportioned <strong>47 m²</strong> room featuring <strong>1 single
+                                    bed</strong> and
+                                <strong>1 double bed</strong>, ideal for small families seeking privacy
+                            </p>
+                            <div class="flex flex-wrap gap-1.5 pt-1">
+                                <span
+                                    class="px-2 5 py-1 rounded-lg bg-[#23331C]/10 text-[#23331C] text-[11px] font-medium">
+                                    Private Balcony
+                                </span>
+                                <span
+                                    class="px-2 5 py-1 rounded-lg bg-[#23331C]/10 text-[#23331C] text-[11px] font-medium">
+                                    Private Kitchen
+                                </span>
+                                <span
+                                    class="px-2 5 py-1 rounded-lg bg-[#23331C]/10 text-[#23331C] text-[11px] font-medium">
+                                    Garden View
+                                </span>
+                                <span
+                                    class="px-2 5 py-1 rounded-lg bg-[#23331C]/10 text-[#23331C] text-[11px] font-medium">
+                                    Air Conditioning
+                                </span>
+                                <span
+                                    class="px-2 5 py-1 rounded-lg bg-[#23331C]/10 text-[#23331C] text-[11px] font-medium">
+                                    Flat-screen TV
+                                </span>
+                            </div>
+                        </div>
+                        <div class="pt-4 border-t border-[#23331C]/10 flex items-center gap-2.5">
+                            <a href="https://wa.me/+918095039999" target="_blank"
+                                class="flex-1 inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl text-[#f4efe6] bg-[#23331C] border border-[#23331C] hover:bg-[#23331C]/80 text-xs font-semibold transition-all duration-700">
+                                <i class="fa fa-whatsapp text-[#25d364]" aria-hidden="true"></i> Inquire on WhatsApp
+                            </a>
+                            <a href="tel:+919633058444"
+                                class="px-4 py-2 rounded-xl border border-[#23331C]/20 text-[#23331C] hover:bg-[#efe2d2] transition-all duration-700">
+                                <i class="fa fa-phone" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+                <article data-category="deluxe"
+                    class="stay-card bg-[#F4EFE6] rounded-3xl overflow-hidden border border-[#f4efe6]/40 shadow-md hover:shadow-xl transition-all flex flex-col animate-card">
+                    <div class="relative aspect-[16/10] overflow-hidden">
+                        <img src="/images/accomodation/1.png" alt="img"
+                            class="w-full h-full object-cover hover:scale-105 transition-transform duration-700">
+                        <span
+                            class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-[#23331C] text-[#f4efe6] text-xs">Private
+                            Terrace</span>
+                    </div>
+                    <div class="flex-1 flex flex-col justify-between space-y-5 p-6">
+                        <div class="space-y-3">
+                            <div class="flex items-start justify-between gap-2">
+                                <h3 class="text-2xl font-bold text-[#23331C] font-serif">
+                                    Deluxe Double Room with Terrace
+                                </h3>
+                            </div>
+                            <div class="flex items-baseline gap-1.5">
+                                <span class="text-xs uppercase text-[#23331C]/65 font font-semibold"> Starting
+                                    From</span>
+                                <span class="text-xl font-bold text-[#23331C] font-serif">
+                                    &#8377; 4,500
+                                </span>
+                                <span class="text-xs text-[#23331C]/65">night (indicative)</span>
+                            </div>
+                            <p class="text-xs text-[#23331C]/80">
+                                Features <strong>1 extra-large double bed</strong>, a breezy private terrace overlooking
+                                the gardens, and an in-room private kitchen.
+                            </p>
+                            <div class="flex flex-wrap gap-1.5 pt-1">
+                                <span
+                                    class="px-2 5 py-1 rounded-lg bg-[#23331C]/10 text-[#23331C] text-[11px] font-medium">
+                                    Private Terrace
+                                </span>
+                                <span
+                                    class="px-2 5 py-1 rounded-lg bg-[#23331C]/10 text-[#23331C] text-[11px] font-medium">
+                                    Private Kitchen
+                                </span>
+                                <span
+                                    class="px-2 5 py-1 rounded-lg bg-[#23331C]/10 text-[#23331C] text-[11px] font-medium">
+                                    Tea/Coffee Maker
+                                </span>
+                                <span
+                                    class="px-2 5 py-1 rounded-lg bg-[#23331C]/10 text-[#23331C] text-[11px] font-medium">
+                                    AC & Free WiFi
+                                </span>
+                            </div>
+                        </div>
+                        <div class="pt-4 border-t border-[#23331C]/10 flex items-center gap-2.5">
+                            <a href="https://wa.me/+918095039999" target="_blank"
+                                class="flex-1 inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl text-[#f4efe6] bg-[#23331C] border border-[#23331C] hover:bg-[#23331C]/80 text-xs font-semibold transition-all duration-700">
+                                <i class="fa fa-whatsapp text-[#25d364]" aria-hidden="true"></i> Inquire on WhatsApp
+                            </a>
+                            <a href="tel:+919633058444"
+                                class="px-4 py-2 rounded-xl border border-[#23331C]/20 text-[#23331C] hover:bg-[#efe2d2] transition-all duration-700">
+                                <i class="fa fa-phone" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+                <article data-category="dormitory"
+                    class="stay-card bg-[#F4EFE6] rounded-3xl overflow-hidden border border-[#f4efe6]/40 shadow-md hover:shadow-xl transition-all flex flex-col animate-card">
+                    <div class="relative aspect-[16/10] overflow-hidden">
+                        <img src="/images/accomodation/7.png" alt="img"
+                            class="w-full h-full object-cover hover:scale-105 transition-transform duration-700">
+                        <span
+                            class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-[#23331C] text-[#f4efe6] text-xs">Group
+                            & Backpackers</span>
+                    </div>
+                    <div class="flex-1 flex flex-col justify-between space-y-5 p-6">
+                        <div class="space-y-3">
+                            <div class="flex items-start justify-between gap-2">
+                                <h3 class="text-2xl font-bold text-[#23331C] font-serif">
+                                    4-Bed Mixed Dormitory Room
+                                </h3>
+                            </div>
+                            <div class="flex items-baseline gap-1.5">
+                                <!-- <span class="text-xs uppercase text-[#23331C]/65 font font-semibold"> Starting From</span>
+                                <span class="text-xl font-bold text-[#23331C] font-serif">
+                                    &#8377; 4,500
+                                </span>
+                                <span class="text-xs text-[#23331C]/65">night (indicative)</span> -->
+                            </div>
+                            <p class="text-xs text-[#23331C]/80">
+                                Bright <strong>23 m²</strong> shared dormitory featuring <strong>4 single beds</strong>,
+                                private ensuite bathroom, AC, and a scenic palm-facing balcony.
+                            </p>
+                            <div class="flex flex-wrap gap-1.5 pt-1">
+                                <span
+                                    class="px-2 5 py-1 rounded-lg bg-[#23331C]/10 text-[#23331C] text-[11px] font-medium">
+                                    4 Single Beds
+                                </span>
+                                <span
+                                    class="px-2 5 py-1 rounded-lg bg-[#23331C]/10 text-[#23331C] text-[11px] font-medium">
+                                    Balcony & Garden View
+                                </span>
+                                <span
+                                    class="px-2 5 py-1 rounded-lg bg-[#23331C]/10 text-[#23331C] text-[11px] font-medium">
+                                    Private Bathroom
+                                </span>
+                                <span
+                                    class="px-2 5 py-1 rounded-lg bg-[#23331C]/10 text-[#23331C] text-[11px] font-medium">
+                                    AC & Free WiFi
+                                </span>
+                            </div>
+                        </div>
+                        <div class="pt-4 border-t border-[#23331C]/10 flex items-center gap-2.5">
+                            <a href="https://wa.me/+918095039999" target="_blank"
+                                class="flex-1 inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl text-[#f4efe6] bg-[#23331C] border border-[#23331C] hover:bg-[#23331C]/80 text-xs font-semibold transition-all duration-700">
+                                <i class="fa fa-whatsapp text-[#25d364]" aria-hidden="true"></i> Inquire on WhatsApp
+                            </a>
+                            <a href="tel:+919633058444"
+                                class="px-4 py-2 rounded-xl border border-[#23331C]/20 text-[#23331C] hover:bg-[#efe2d2] transition-all duration-700">
+                                <i class="fa fa-phone" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+                <article data-category="deluxe"
+                    class="stay-card bg-[#F4EFE6] rounded-3xl overflow-hidden border border-[#f4efe6]/40 shadow-md hover:shadow-xl transition-all flex flex-col animate-card">
+                    <div class="relative aspect-[16/10] overflow-hidden">
+                        <img src="/images/accomodation/6.png" alt="img"
+                            class="w-full h-full object-cover hover:scale-105 transition-transform duration-700">
+                        <span
+                            class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-[#23331C] text-[#f4efe6] text-xs">Garden
+                            Balcony</span>
+                    </div>
+                    <div class="flex-1 flex flex-col justify-between space-y-5 p-6">
+                        <div class="space-y-3">
+                            <div class="flex items-start justify-between gap-2">
+                                <h3 class="text-2xl font-bold text-[#23331C] font-serif">
+
+                                    Deluxe Double Room with Balcony
+                                </h3>
+                            </div>
+                            <!-- <div class="flex items-baseline gap-1.5">
+                                <span class="text-xs uppercase text-[#23331C]/65 font font-semibold"> Starting From</span>
+                                <span class="text-xl font-bold text-[#23331C] font-serif">
+                                    &#8377; 4,500
+                                </span>
+                                <span class="text-xs text-[#23331C]/65">night (indicative)</span>
+                            </div> -->
+                            <p class="text-xs text-[#23331C]/80">
+                                Serene couples' retreat with <strong>1 large double bed</strong>, a private balcony
+                                framing tropical palms, and private ensuite bathroom.
+                            </p>
+                            <div class="flex flex-wrap gap-1.5 pt-1">
+                                <span
+                                    class="px-2 5 py-1 rounded-lg bg-[#23331C]/10 text-[#23331C] text-[11px] font-medium">
+                                    Private Balcony
+                                </span>
+                                <span
+                                    class="px-2 5 py-1 rounded-lg bg-[#23331C]/10 text-[#23331C] text-[11px] font-medium">
+                                    Garden View
+                                </span>
+                                <span
+                                    class="px-2 5 py-1 rounded-lg bg-[#23331C]/10 text-[#23331C] text-[11px] font-medium">
+                                    Air Conditioning
+                                </span>
+                                <span
+                                    class="px-2 5 py-1 rounded-lg bg-[#23331C]/10 text-[#23331C] text-[11px] font-medium">
+                                    Tea & Coffee Maker
+                                </span>
+                            </div>
+                        </div>
+                        <div class="pt-4 border-t border-[#23331C]/10 flex items-center gap-2.5">
+                            <a href="https://wa.me/+918095039999" target="_blank"
+                                class="flex-1 inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl text-[#f4efe6] bg-[#23331C] border border-[#23331C] hover:bg-[#23331C]/80 text-xs font-semibold transition-all duration-700">
+                                <i class="fa fa-whatsapp text-[#25d364]" aria-hidden="true"></i> Inquire on WhatsApp
+                            </a>
+                            <a href="tel:+919633058444"
+                                class="px-4 py-2 rounded-xl border border-[#23331C]/20 text-[#23331C] hover:bg-[#efe2d2] transition-all duration-700">
+                                <i class="fa fa-phone" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+
+        </div>
+    </section>
+
+    <!--  Amenities-->
+    <section id="amenities" class="bg-[#f4efe6] py-16 md:py-24 lg:py-28 px-4 sm:px-6 lg:px-8 pb-12 border-b border-[#23331C]/10">
+        <div class="container max-w-7xl mx-auto">
+            <div class="flex md-flex-row md:items-end justify-between gap-6 mb-14">
+                <div class="space-y-3 max-w-2xl">
+                    <div
+                        class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#b6a00e]">
+                        <span class="w-8 h-[1px] bg-[#b6a00e]"></span>
+                        <!-- <span class="bg-[#b6a00e] w-8 h-[1px] inline-block"></span> -->
+                        <span>Resort Facilities & Wellness</span>
+                    </div>
+                    <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#23331C]">
+                        Thoughtful Amenties for Every Guest
+                    </h2>
+                </div>
+                <p class="text-sm text-[#23331C]/75 max-w-md">
+                    Rated <strong>9.4/10 for Facilities</strong> by verified guests - combining wellness recreation with
+                    home - like convenience.
+                </p>
+            </div>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-10">
+
+                <div class="bg-[#23331C]/80 rounded-3xl border border-[#23331C]/15 shadow-sm overflow-hidden">
+                    <!-- <div
+                        class="overflow-hidden rounded-t-2xl bg-[#efe2d2] flex items-center justify-center text-[#b6a00e] ">
+                        <img src="/images/accomodation/5.png" alt=""
+                            class=" object-cover transition-transform duration-700 hover:scale-105 rounded-t-2xl">
+                    </div> -->
+                    <div class="space-y-2 py-6 sm:py-10  px-4 sm:px-6">
+                        <span class="text-[11px] uppercase tracking-wider font-semibold text-[#b6a00e]">
+                            Active Recreation
+                        </span>
+                        <h2 class="font-bold text-2xl font-serif text-[#f4efe6]">
+                            Fitness & Gym Studio
+                        </h2>
+                        <p class="text-xs text-[#f4efe6]">
+                            Keep up your wellness routine with our multi-station gym, treadmill, stationary exercise
+                            bike, free weights, and badminton gear.
+                        </p>
+                    </div>
+                </div>
+                <div class="bg-[#f4efe6]/80 rounded-3xl border border-[#23331C]/15 shadow-sm overflow-hidden">
+                    <!-- <div
+                        class="overflow-hidden rounded-t-2xl bg-[#efe2d2] flex items-center justify-center text-[#b6a00e] ">
+                        <img src="/images/accomodation/2.png" alt=""
+                            class=" object-cover transition-transform duration-700 hover:scale-105 rounded-t-2xl">
+                    </div> -->
+                    <div class="space-y-2 py-6 sm:py-10  px-4 sm:px-6">
+                        <span class="text-[11px] uppercase tracking-wider font-semibold text-[#b6a00e]">
+                            complementory : Open all year
+                        </span>
+                        <h2 class="font-bold text-2xl font-serif text-[#23331C]/80">
+                            Rooftop Indoor Pool
+                        </h2>
+                        <p class="text-xs text-[#23331C]/">
+                            Enjoy sheltered year-round swimming on our scenic rooftop with complimentary pool & beach
+                            towels provided (adults-only pool zone).
+                        </p>
+                    </div>
+                </div>
+                <div class="bg-[#f4efe6]/80 rounded-3xl border border-[#23331C]/15 shadow-sm overflow-hidden">
+                    <!-- <div
+                        class="overflow-hidden rounded-t-2xl bg-[#efe2d2] flex items-center justify-center text-[#b6a00e] ">
+                        <img src="/images/about/about-2.png" alt=""
+                            class=" object-cover transition-transform duration-700 hover:scale-105 rounded-t-2xl">
+                    </div> -->
+                    <div class="space-y-2 py-6 sm:py-10  px-4 sm:px-6">
+                        <span class="text-[11px] uppercase tracking-wider font-semibold text-[#b6a00e]">
+                            Open-Air Serenity
+                        </span>
+                        <h2 class="font-bold text-2xl font-serif text-[#23331C]/80">
+                            Gardens & Sun Terrace
+                        </h2>
+                        <p class="text-xs text-[#23331C]/">
+                            Relax amidst curated tropical landscaping with outdoor furniture, a dedicated outdoor dining
+                            area, and breezy terraces.
+                        </p>
+                    </div>
+                </div>
+                <div class="bg-[#f4efe6]/80 rounded-3xl border border-[#23331C]/15 shadow-sm overflow-hidden">
+                    <!-- <div
+                        class="overflow-hidden rounded-t-2xl bg-[#efe2d2] flex items-center justify-center text-[#b6a00e] ">
+                        <img src="/images/about/about-2.png" alt=""
+                            class=" object-cover transition-transform duration-700 hover:scale-105 rounded-t-2xl">
+                    </div> -->
+                    <div class="space-y-2 py-6 sm:py-10  px-4 sm:px-6">
+                        <span class="text-[11px] uppercase tracking-wider font-semibold text-[#b6a00e]">
+                            No Extra Charges
+                        </span>
+                        <h2 class="font-bold text-2xl font-serif text-[#23331C]/80">
+                            Pet-Friendly Sanctuary
+                        </h2>
+                        <p class="text-xs text-[#23331C]/">
+                            Travel with your four-legged companions—pets are warmly allowed on request with zero extra
+                            charges.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-[#f4efe6] py-16 rounded-3xl p-6 sm:p-10 border border-[#23331C]/15 shadow-sm">
+                <h3 class="font-serif text-2xl font-bold text-[#23331C] mb-6 pb-6 border-b border-[#23331C]/10">
+                    Complete Comforts & Guest Services
+                </h3>
+                <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 text-xs sm:text-sm">
+                    <div class="space-y-3">
+                        <div class="font-bold text-[#23331C] flex items-center gap-2">
+                            <i class="fa fa-wifi" aria-hidden="true"></i>
+                            <span>Connectivity & Parking</span>
+                        </div>
+                        <ul class="space-y-2 text-[#23331C]/80">
+                            <li class="flex items-center gap-2">
+                                <i class="fa fa-hand-o-right" aria-hidden="true"></i>
+                                Free WiFi in all areas
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <i class="fa fa-hand-o-right" aria-hidden="true"></i>
+                                Free private on-site parking
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <i class="fa fa-hand-o-right" aria-hidden="true"></i>
+                                Airport shuttle & car hire
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <i class="fa fa-hand-o-right" aria-hidden="true"></i>
+                                Bicycle parking available
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="font-bold text-[#23331C] flex items-center gap-2">
+                            <i class="fa fa-coffee" aria-hidden="true"></i>
+                            <span>In-Room & Kitchen</span>
+                        </div>
+                        <ul class="space-y-2 text-[#23331C]/80">
+                            <li class="flex items-center gap-2">
+                                <i class="fa fa-hand-o-right" aria-hidden="true"></i>
+                                Tea/Coffee maker & electric kettle
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <i class="fa fa-hand-o-right" aria-hidden="true"></i>
+                                Dining table & private kitchen*
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <i class="fa fa-hand-o-right" aria-hidden="true"></i>
+                                Air conditioning & electric blankets
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <i class="fa fa-hand-o-right" aria-hidden="true"></i>
+                                Private bath, hairdryer & toiletries
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="font-bold text-[#23331C] flex items-center gap-2">
+                            <i class="fa fa-university" aria-hidden="true"></i>
+                            <span>Hospitality & Care</span>
+                        </div>
+                        <ul class="space-y-2 text-[#23331C]/80">
+                            <li class="flex items-center gap-2">
+                                <i class="fa fa-hand-o-right" aria-hidden="true"></i>
+                                Private check-in / check-out
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <i class="fa fa-hand-o-right" aria-hidden="true"></i>
+                                Luggage storage & invoice provided
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <i class="fa fa-hand-o-right" aria-hidden="true"></i>
+                                Languages: English & Hindi
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <i class="fa fa-hand-o-right" aria-hidden="true"></i>
+                                Laundry, ironing & dry cleaning
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="font-bold text-[#23331C] flex items-center gap-2">
+                            <i class="fa fa-shield" aria-hidden="true"></i>
+                            <span>Safety & Accessibility</span>
+                        </div>
+                        <ul class="space-y-2 text-[#23331C]/80">
+                            <li class="flex items-center gap-2">
+                                <i class="fa fa-hand-o-right" aria-hidden="true"></i>
+                                24-hour property security
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <i class="fa fa-hand-o-right" aria-hidden="true"></i>
+                                CCTV in exterior & common areas
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <i class="fa fa-hand-o-right" aria-hidden="true"></i>
+                                Elevator / Lift access
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <i class="fa fa-hand-o-right" aria-hidden="true"></i>
+                                Allergy-free & non-smoking rooms
+
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<!--  -->
+    <section id="gallery" class="bg-[#efe9dca6] py-16 md:py-24 lg:py-28 px-4 sm:px-6 lg:px-8 pb-12 border-b border-[#23331C]/10">
+        <div class="container max-w-7xl mx-auto">
+            <div class="mx-auto text-center space-y-3 mb-12">
+                <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#b6a00e] ">
+                    <span class="w-6 h-[1px] bg-[#b6a00e]"></span>
+                    <span> Visual Tour</span>
+                    <span class="w-6 h-[1px] bg-[#b6a00e]"></span>
+                </div>
+                <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#23331C]">
+                    Glimpses of The River Valley Resort
+                </h2>
+                <p class="text-sm text-[#23331C]/75">
+                    Click any photograph to expand and explore our architectural villa, tropical palm balconies, pool
+                    deck, and wellness studio.
+                </p>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                <button type="button"
+                    class="gallery-item group relative rounded-3xl overflow-hidden aspect-[4/3] shadow-md border border-[#23331C]/10 text-left focus:outline-none"
+                    data-title="Signature Villa" data-caption="Private Pool & Courtyard" data-images='[
+                        "/images/accomodation/2.png",
+                        "/images/accomodation/8.jpg",
+                        "/images/accomodation/6.png"
+                    ]' data-captions='[
+                        "Private Pool & Courtyard",
+                        "Kitchen",
+                        "Balcony"
+                    ]' aria-label="View larger gallery: Signature Villa — Private Pool & Courtyard">
+                    <img src="/images/accomodation/2.png" alt="Signature Villa — Private Pool & Courtyard"
+                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-[#23331C]/80 via-transparent to-transparent opacity-80 group-hover:opacity-95 transition-opacity">
+                    </div>
+
+                    <!-- Optional: subtle multi-photo badge -->
+                    <span
+                        class="absolute top-4 right-4 px-2.5 py-1 rounded-full text-[11px] font-medium bg-[#23331C]/75 text-[#f4efe6] backdrop-blur-sm">
+                        3 photos
+                    </span>
+
+                    <div class="absolute bottom-4 left-4 right-4 flex items-end justify-between text-[#f4efe6]">
+                        <div>
+                            <span class="text-[10px] uppercase tracking-wider text-[#b6a00e] block">
+                                Signature Villa
+                            </span>
+                            <span class="font-serif text-lg font-semibold block">
+                                Private Pool &amp; Courtyard
+                            </span>
+                        </div>
+                        <span class="px-3 py-1.5 rounded-full bg-[#f7f3ea33] backdrop-blur-sm">
+                            <i class="fa fa-expand" aria-hidden="true"></i>
+                        </span>
+                    </div>
+                </button>
+                <!-- <button type="button" class="gallery-item group relative rounded-3xl overflow-hidden aspect-[4/3] shadow-md border border-[#23331C]/10 text-left focus:outline-none"
+                    data-src="/images/accomodation/2.png" data-caption="Private Pool & Courtyard"
+                    aria-label="View larger image: Signature Villa — Private Pool &amp; Courtyard">
+                    <img src="/images/accomodation/2.png" alt=""
+                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-[#23331C]/80 via-transparent to-transparent opacity-80 group-hover:opacity-95 transition-opacity">
+
+                    </div>
+                    <div class="absolute bottom-4 left-4 right-4 flex items-end justify-between text-[#f4efe6]">
+                        <div class="">
+                            <span class="text-[10px] uppercase tracking-wider text-[#b6a00e] block">
+                                Signature Villa
+                            </span>
+                            <span class="font-serif text-lg font-semibold mt-3">
+                                Private Pool & Courtyard
+                            </span>
+                        </div>
+                        <span class="px-3 py-1.5 rounded-full bg-[#f7f3ea33] backdrop-blur-sm">
+                            <i class="fa fa-expand" aria-hidden="true"></i>
+                        </span>
+                    </div>
+                </button> -->
+                <button type="button"
+                    class="gallery-item group relative rounded-3xl overflow-hidden aspect-[4/3] shadow-md border border-[#23331C]/10 text-left focus:outline-none"
+                    data-src="/images/accomodation/5.png" data-caption="Fitness & Cardio Studio"
+                    aria-label="View larger image: Wellness - Fitness & Cardio Studio">
+                    <img src="/images/accomodation/5.png" alt=""
+                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-[#23331C]/80 via-transparent to-transparent opacity-80 group-hover:opacity-95 transition-opacity">
+
+                    </div>
+                    <div class="absolute bottom-4 left-4 right-4 flex items-end justify-between text-[#f4efe6]">
+                        <div class="">
+                            <span class="text-[10px] uppercase tracking-wider text-[#b6a00e] block">
+                                Wellness
+                            </span>
+                            <span class="font-serif text-lg font-semibold mt-3">
+                                Fitness & Cardio Studio
+                            </span>
+                        </div>
+                        <span class="px-3 py-1.5 rounded-full bg-[#f7f3ea33] backdrop-blur-sm">
+                            <i class="fa fa-expand" aria-hidden="true"></i>
+                        </span>
+                    </div>
+                </button>
+                <button type="button"
+                    class="gallery-item group relative rounded-3xl overflow-hidden aspect-[4/3] shadow-md border border-[#23331C]/10 text-left focus:outline-none"
+                    data-src="/images/accomodation/3.png" data-caption=" Deluxe Suite Bedroom Interior"
+                    aria-label="View larger image: Accommodation —  Deluxe Suite Bedroom Interior">
+                    <img src="/images/accomodation/3.png" alt=""
+                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-[#23331C]/80 via-transparent to-transparent opacity-80 group-hover:opacity-95 transition-opacity">
+
+                    </div>
+                    <div class="absolute bottom-4 left-4 right-4 flex items-end justify-between text-[#f4efe6]">
+                        <div class="">
+                            <span class="text-[10px] uppercase tracking-wider text-[#b6a00e] block">
+                                Accommodations
+
+                            </span>
+                            <span class="font-serif text-lg font-semibold mt-3">
+                                Deluxe Suite Bedroom Interior
+                            </span>
+                        </div>
+                        <span class="px-3 py-1.5 rounded-full bg-[#f7f3ea33] backdrop-blur-sm">
+                            <i class="fa fa-expand" aria-hidden="true"></i>
+                        </span>
+                    </div>
+                </button>
+                <button type="button"
+                    class="gallery-item group relative rounded-3xl overflow-hidden aspect-[4/3] shadow-md border border-[#23331C]/10 text-left focus:outline-none"
+                    data-src="/images/accomodation/4.png" data-caption="Warm Wood & Linen Suites"
+                    aria-label="View larger image: Accommodation Warm Wood & Linen Suites">
+                    <img src="/images/accomodation/4.png" alt=""
+                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-[#23331C]/80 via-transparent to-transparent opacity-80 group-hover:opacity-95 transition-opacity">
+
+                    </div>
+                    <div class="absolute bottom-4 left-4 right-4 flex items-end justify-between text-[#f4efe6]">
+                        <div class="">
+                            <span class="text-[10px] uppercase tracking-wider text-[#b6a00e] block">
+                                Accommodation
+                            </span>
+                            <span class="font-serif text-lg font-semibold mt-3">
+                                Warm Wood & Linen Suites
+                            </span>
+                        </div>
+                        <span class="px-3 py-1.5 rounded-full bg-[#f7f3ea33] backdrop-blur-sm">
+                            <i class="fa fa-expand" aria-hidden="true"></i>
+                        </span>
+                    </div>
+                </button>
+                <button type="button"
+                    class="gallery-item group relative rounded-3xl overflow-hidden aspect-[4/3] shadow-md border border-[#23331C]/10 text-left focus:outline-none"
+                    data-src="/images/accomodation/6.png" data-caption="Balcony"
+                    aria-label="View larger image: Balcony">
+                    <img src="/images/accomodation/6.png" alt=""
+                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-[#23331C]/80 via-transparent to-transparent opacity-80 group-hover:opacity-95 transition-opacity">
+
+                    </div>
+                    <div class="absolute bottom-4 left-4 right-4 flex items-end justify-between text-[#f4efe6]">
+                        <div class="">
+                            <span class="text-[10px] uppercase tracking-wider text-[#b6a00e] block">
+                                Garden Views
+                            </span>
+                            <span class="font-serif text-lg font-semibold mt-3">
+                                Balcony & Seating
+                            </span>
+                        </div>
+                        <span class="px-3 py-1.5 rounded-full bg-[#f7f3ea33] backdrop-blur-sm">
+                            <i class="fa fa-expand" aria-hidden="true"></i>
+                        </span>
+                    </div>
+                </button>
+                <button type="button"
+                    class="gallery-item group relative rounded-3xl overflow-hidden aspect-[4/3] shadow-md border border-[#23331C]/10 text-left focus:outline-none"
+                    data-src="/images/accomodation/8.jpg" data-caption="kitchen VIEW - Kitchen & Breakfast Bar"
+                    aria-label="View larger image: kitchen view - Kitchen & Breakfast Bar">
+                    <img src="/images/accomodation/8.jpg" alt=""
+                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-[#23331C]/80 via-transparent to-transparent opacity-80 group-hover:opacity-95 transition-opacity">
+
+                    </div>
+                    <div class="absolute bottom-4 left-4 right-4 flex items-end justify-between text-[#f4efe6]">
+                        <div class="">
+                            <span class="text-[10px] uppercase tracking-wider text-[#b6a00e] block">
+                                kitchen VIEW
+                            </span>
+                            <span class="font-serif text-lg font-semibold mt-3">
+                                Kitchen & Breakfast Bar
+                            </span>
+                        </div>
+                        <span class="px-3 py-1.5 rounded-full bg-[#f7f3ea33] backdrop-blur-sm">
+                            <i class="fa fa-expand" aria-hidden="true"></i>
+                        </span>
+                    </div>
+                </button>
+            </div>
+        </div>
+    </section>
+<!--  -->
+
+
+
+    <section id="surroundings" class="bg-[#efe9dca6] py-16 md:py-24 lg:py-28 px-4 sm:px-6 lg:px-8 pb-12 border-b border-[#23331C]/10">
+        <div class="container max-w-7xl mx-auto">
+            <div class="mx-auto text-center space-y-3 mb-14">
+                <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#b6a00e]">
+                    <span class="w-6 h-[1px] bg-[#b6a00e]"></span>
+                    <span>Kozhikode Neighborhood</span>
+                    <span class="w-6 h-[1px] bg-[#b6a00e]"></span>
+                </div>
+                <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#23331C]">
+                    Property Surroundings & Distances
+                </h2>
+                <p class="text-sm text-[#23331C]/75">
+                    Peacefully tucked away from city bustle while staying effortlessly connected to Kozhikode landmarks,
+                    local eateries, and airports.
+                </p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- CARD-1 -->
+                <div class="bg-[#f4efe6] rounded-3xl p-7 border border-[#23331C]/15 shadow-sm">
+                    <div class="flex items-center gap-3 pb-4 mb-5 border-b border-[#23331C]/10">
+                        <div class="w-10 h-10 rounded-xl bg-[#23331C] text-[#b6a00e] flex items-center justify-center">
+                            <i class="fa fa-location-arrow" aria-hidden="true"></i>
+                        </div>
+                        <div class="">
+                            <h3 class="font-serif text-2xl font-bold text-[#23331C]">
+                                What's Nearby
+                            </h3>
+                            <p class="text-xs text-[#23331C]/65"> Landmarks & Grounds</p>
+                        </div>
+                    </div>
+                    <ul class="space-y-3.5 text-sm">
+                        <li class="flex items-center justify-between gap-2">
+                            <span class="text-[#23331C]/85">NIT Cricket Stadium</span>
+                            <span
+                                class="text-semibold text-[#23331C] bg-[#23331C]/10 px-2.5 py-0.5 rounded-full text-xs shrink-0">8
+                                km</span>
+                        </li>
+                        <li class="flex items-center justify-between gap-2">
+                            <span class="text-[#23331C]/85">Sacred Heart HSS Playground</span>
+                            <span
+                                class="text-semibold text-[#23331C] bg-[#23331C]/10 px-2.5 py-0.5 rounded-full text-xs shrink-0">9
+                                km</span>
+                        </li>
+                        <li class="flex items-center justify-between gap-2">
+                            <span class="text-[#23331C]/85">St. Sebastians HS Ground</span>
+                            <span
+                                class="text-semibold text-[#23331C] bg-[#23331C]/10 px-2.5 py-0.5 rounded-full text-xs shrink-0">13
+                                km</span>
+                        </li>
+                        <li class="flex items-center justify-between gap-2">
+                            <span class="text-[#23331C]/85">St. Joseph's HSS Pullurampara</span>
+                            <span
+                                class="text-semibold text-[#23331C] bg-[#23331C]/10 px-2.5 py-0.5 rounded-full text-xs shrink-0">15
+                                km</span>
+                        </li>
+                        <li class="flex items-center justify-between gap-2">
+                            <span class="text-[#23331C]/85">Kozhikode Medical College Ground</span>
+                            <span
+                                class="text-semibold text-[#23331C] bg-[#23331C]/10 px-2.5 py-0.5 rounded-full text-xs shrink-0">18
+                                km</span>
+                        </li>
+                        <li class="flex items-center justify-between gap-2">
+                            <span class="text-[#23331C]/85">Thushargiri Waterfalls</span>
+                            <span
+                                class="text-semibold text-[#23331C] bg-[#23331C]/10 px-2.5 py-0.5 rounded-full text-xs shrink-0">
+                                -
+                            </span>
+                        </li>
+                        <li class="flex items-center justify-between gap-2">
+                            <span class="text-[#23331C]/85">Arippara Waterfalls</span>
+                            <span
+                                class="text-semibold text-[#23331C] bg-[#23331C]/10 px-2.5 py-0.5 rounded-full text-xs shrink-0">
+                                10.9 km
+                            </span>
+                        </li>
+                        <li class="flex items-center justify-between gap-2">
+                            <span class="text-[#23331C]/85">Muthappanpuzha Mountain</span>
+                            <span
+                                class="text-semibold text-[#23331C] bg-[#23331C]/10 px-2.5 py-0.5 rounded-full text-xs shrink-0">
+                                -
+                            </span>
+                        </li>
+                        <li class="flex items-center justify-between gap-2">
+                            <span class="text-[#23331C]/85">Kozhikode Beach</span>
+                            <span
+                                class="text-semibold text-[#23331C] bg-[#23331C]/10 px-2.5 py-0.5 rounded-full text-xs shrink-0">
+                                -
+                            </span>
+                        </li>
+                        <li class="flex items-center justify-between gap-2">
+                            <span class="text-[#23331C]/85">Kappad Beach</span>
+                            <span
+                                class="text-semibold text-[#23331C] bg-[#23331C]/10 px-2.5 py-0.5 rounded-full text-xs shrink-0">
+                                -
+                            </span>
+                        </li>
+                    </ul>
+                </div>
+                <!-- CARD-2 -->
+                <div class="bg-[#f4efe6] rounded-3xl p-7 border border-[#23331C]/15 shadow-sm">
+                    <div class="flex items-center gap-3 pb-4 mb-5 border-b border-[#23331C]/10">
+                        <div class="w-10 h-10 rounded-xl bg-[#23331C] text-[#b6a00e] flex items-center justify-center">
+                            <i class="fa fa-cutlery" aria-hidden="true"></i>
+                        </div>
+                        <div class="">
+                            <h3 class="font-serif text-2xl font-bold text-[#23331C]">
+                                Restaurants & Cafes
+                            </h3>
+                            <p class="text-xs text-[#23331C]/65">Local Flavors Close By</p>
+                        </div>
+                    </div>
+                    <ul class="space-y-3.5 text-sm">
+                        <li class="flex items-center justify-between gap-2">
+                            <span class="text-[#23331C]/85">Delicious Bakery</span>
+                            <span
+                                class="text-semibold text-[#23331C] bg-[#23331C]/10 px-2.5 py-0.5 rounded-full text-xs shrink-0">Cafe/bar</span>
+                        </li>
+                        <li class="flex items-center justify-between gap-2">
+                            <span class="text-[#23331C]/85">Nice Bakery</span>
+                            <span
+                                class="text-semibold text-[#23331C] bg-[#23331C]/10 px-2.5 py-0.5 rounded-full text-xs shrink-0">Cafe</span>
+                        </li>
+                        <li class="flex items-center justify-between gap-2">
+                            <span class="text-[#23331C]/85">Green Peace</span>
+                            <span
+                                class="text-semibold text-[#23331C] bg-[#23331C]/10 px-2.5 py-0.5 rounded-full text-xs shrink-0">Restaurant</span>
+                        </li>
+                        <li class="flex items-center justify-between gap-2">
+                            <span class="text-[#23331C]/85">Manjothil Fast Food</span>
+                            <span
+                                class="text-semibold text-[#23331C] bg-[#23331C]/10 px-2.5 py-0.5 rounded-full text-xs shrink-0">Restaurant</span>
+                        </li>
+                        <li class="flex items-center justify-between gap-2">
+                            <span class="text-[#23331C]/85">Veg/Non Veg Restaurant & Fast Foods</span>
+                            <span
+                                class="text-semibold text-[#23331C] bg-[#23331C]/10 px-2.5 py-0.5 rounded-full text-xs shrink-0">Restaurant</span>
+                        </li>
+                    </ul>
+                </div>
+                <!-- CARD-3 -->
+                <div class="bg-[#f4efe6] rounded-3xl p-7 border border-[#23331C]/15 shadow-sm">
+                    <div class="flex items-center gap-3 pb-4 mb-5 border-b border-[#23331C]/10">
+                        <div class="w-10 h-10 rounded-xl bg-[#23331C] text-[#b6a00e] flex items-center justify-center">
+                            <i class="fa fa-plane" aria-hidden="true"></i>
+                        </div>
+                        <div class="">
+                            <h3 class="font-serif text-2xl font-bold text-[#23331C]">
+                                Closest Airports
+                            </h3>
+                            <p class="text-xs text-[#23331C]/65">Transfers Available on Request</p>
+                        </div>
+                    </div>
+                    <ul class="space-y-3.5 text-sm">
+                        <li class="flex items-center justify-between gap-2">
+                            <span class="text-[#23331C]/85">Calicut International Airport</span>
+                            <span
+                                class="text-semibold text-[#23331C] bg-[#23331C]/10 px-2.5 py-0.5 rounded-full text-xs shrink-0">32
+                                km</span>
+                        </li>
+                        <li class="flex items-center justify-between gap-2">
+                            <span class="text-[#23331C]/85">Kannur International Airport</span>
+                            <span
+                                class="text-semibold text-[#23331C] bg-[#23331C]/10 px-2.5 py-0.5 rounded-full text-xs shrink-0">106
+                                km</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="bg-[#23331C]/80 py-16 md:py-24 lg:py-28 px-4 sm:px-6 lg:px-8 pb-12 border-b border-[#23331C]/10">
+        <div class="container max-w-7xl mx-auto">
+            <div class="mx-auto text-center space-y-3 mb-14">
+                <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#b6a00e]">
+                    <span class="w-6 h-[1px] bg-[#b6a00e]"></span>
+                    <span>Direct Host Concierge</span>
+                    <span class="w-6 h-[1px] bg-[#b6a00e]"></span>
+                </div>
+                <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#f4efe6]">
+                    Connect With Us Directly
+                </h2>
+                <p class="text-sm text-[#f4efe6]">
+                    We prefer personal hospitality over automated reservation forms. Call our desk directly or tap any
+                    quick-message preset below to start a WhatsApp conversation with our team in Kozhikode.
+                </p>
+            </div>
+            <div class="grid lg:grid-cols-2 gap-8 items-stretch">
+                <div
+                    class="bg-[#f4efe6] text-[#23331C] rounded-3xl p-7 sm:p-10 shadow-xl flex flex-col justify-between space-y-8">
+                    <div class="space-y-4">
+                        <div
+                            class="w-14 h-14 rounded-2xl bg-[#23331C] text-[#b6a00e] text-[1.5rem] flex items-center justify-center ">
+                            <i class="fa fa-phone" aria-hidden="true"></i>
+                        </div>
+                        <h3 class="font-serif text-3xl fonr-bold text-[#23331C]">
+                            Speak With Our Host Desk
+                        </h3>
+                        <p class="text-sm text-[#23331C]/75 leading-relaxed">
+                            Have questions about family group arrangements, pet-friendly policies, or private pool villa
+                            availability? Call us directly—our hosts speak English and Hindi.
+                        </p>
+                    </div>
+                    <div class="space-y-4">
+                        <div
+                            class="p-4 sm:p-5 rounded-2xl bg-[#eee6d7] border border-[#23331C]/15 flex flex-wrap items-center justify-between gap-3">
+                            <div>
+                                <span class="text-[11px] uppercase tracking-wider text-[#23331C]/65 font-bold block">
+                                    Direct Phone & Desk
+                                </span>
+                                <a id="host-phone-link" href="tel:+919633058444"
+                                    class="font-serif text-xl sm:text-2xl font-bold text-[#23331C] hover:text-[#b6a00e] transition-colors">
+                                    +91 9633058444
+                                </a>
+                            </div>
+                            <button type="button" id="copy-phone-btn"
+                                class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#f4efe6] hover:bg-[#23331C] hover:text-[#f4efe6] text-[#23331C] border border-[#23331C]/20 text-xs font-semibold transition-all">
+                                <i class="fa fa-clone" aria-hidden="true"></i>
+                                <span id="copy-phone-label">Copy Number</span>
+                            </button>
+                        </div>
+                        <a href=""
+                            class="w-full inline-flex items-center justify-center gap-3 py-4 px-6 rounded-2xl bg-[#23331C] hover:bg-[#23331C]/80 text-[#b6a00e] font-bold text-[2rem] transition-all shadow-md">
+                            <i class="fa fa-mobile" aria-hidden="true"></i>
+                            <span class="text-sm sm:text-base">Call Now (+91 9633058444)</span>
+                        </a>
+                    </div>
+                </div>
+                <div
+                    class="bg-[#f4efe6] text-[#f4efe6] rounded-3xl p-7 sm:p-10 shadow-xl flex flex-col justify-between space-y-6">
+                    <div class="space-y-3">
+                        <div class="flex items-center justify-between">
+
+                            <div
+                                class="w-14 h-14 rounded-2xl bg-[#25d36626] text-[#1ebe5d] text-[1.5rem] border border-[#1ebe5d] flex items-center justify-center">
+                                <i class="fa fa-whatsapp" aria-hidden="true"></i>
+                            </div>
+                            <span class="bg-[#25d36626] text-xs text-[#23331C] px-4 py-2 rounded-full font-bold">
+                                <i class="fa fa-circle text-[#1ebe5d]" aria-hidden="true"></i>
+                                Quick Response on WhatsApp
+                            </span>
+                        </div>
+                        <h3 class="font-serif text-3xl font-bold text-[#23331C]">Instant WhatsApp Concierge</h3>
+                        <p class="text-sm text-[#23331C]/75 leading-relaxed">
+                            Choose a quick inquiry topic below to open WhatsApp with a pre-filled message, or send a
+                            custom greeting directly.
+                        </p>
+                    </div>
+                    <div class="space-y-2.5">
+                        <span class="text-[11px] uppercase tracking-wider text-[#23331C]/65 font-bold block">
+                            Tap a Quick Inquiry Preset:
+                        </span>
+                        <a href="https://wa.me/+918095039999"
+                            class="flex items-center justify-between p-3.5 rounded-2xl bg-[#eee6d7] text-[#23331C] hover:bg-[#dbd8d3]/70 border border-[#23331C]/10 transition-colors group">
+                            <span class="text-xs sm:text-sm font-semibold text-[#23331C]">
+                                Inquiry about Villa with Private Pool
+                            </span>
+
+                            <i class="fa fa-external-link" aria-hidden="true"></i>
+
+                        </a>
+                        <a href="https://wa.me/+918095039999"
+                            class="flex items-center justify-between p-3.5 rounded-2xl bg-[#eee6d7] text-[#23331C] hover:bg-[#dbd8d3]/70 border border-[#23331C]/10 transition-colors group">
+                            <span class="text-xs sm:text-sm font-semibold text-[#23331C]">
+                                Ask about Weekend Availability & Tariffs
+                            </span>
+
+                            <i class="fa fa-external-link" aria-hidden="true"></i>
+
+                        </a>
+                        <a href="https://wa.me/+918095039999"
+                            class="flex items-center justify-between p-3.5 rounded-2xl bg-[#eee6d7] text-[#23331C] hover:bg-[#dbd8d3]/70 border border-[#23331C]/10 transition-colors group">
+                            <span class="text-xs sm:text-sm font-semibold text-[#23331C]"> Request Airport Pickup &
+                                Location Details</span>
+
+                            <i class="fa fa-external-link" aria-hidden="true"></i>
+
+                        </a>
+                    </div>
+                    <a href="https://wa.me/+918095039999"
+                        class="text-[2rem] w-full inline-flex items-center justify-center gap-3 py-4 px-6 rounded-2xl bg-[#1ebe5d] hover:bg-[#189b4c] text-[#23331C] font-bold transition-all shadow-md">
+                        <i class="fa fa-comments-o" aria-hidden="true"></i>
+                        <span class="text-sm sm:text-base">Open WhatsApp Chat</span>
+                    </a>
+                </div>
+            </div>
+            <div
+                class="mt-10 rounded-2xl bg-[#23331C] border border-[#f4efe6] p-5 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+                <div class="flex items-center gap-3.5">
+                    <div
+                        class="px-3 py-1.5 rounded-xl bg-[#b6a00e] text-[#23331C] font-serif text-xl font-bold shrink-0">
+                        9.3
+                    </div>
+                    <p class="text-xs sm:text-sm text-[#f4efe6]">
+                        Guests can also read our verified traveler reviews on
+                        <strong class="text-[#f4efe6]">Booking.com</strong> under
+                        <strong class="text-[#b6a00e]">River Valley Home Stay, Kozhikode</strong>
+                        (Superb 9.3/10 across Staff, Facilities, Cleanliness & Comfort).
+                    </p>
+                </div>
+                <span class="text-xs uppercase tracking-wider text-[#f4efe6] font-semibold shrink-0 text-center">
+                    <span>Direct Portfolio</span>
+                    <span class="inline-block w-1.5 h-1.5 rounded-full bg-current mr-2 ml-2" aria-hidden="true"></span>
+                    <span>No Online Checkout</span>
+                </span>
+            </div>
+        </div>
+    </section>
+
+<footer class="bg-[#23331C] text-[#f4efe6] border-t border-[#5c574f] pt-12 sm:pt-14 pb-24 sm:pb-14">
+    <div class="container max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-8 lg:gap-10 pb-10 border-b border-[#5c574f]">
+
+            <!-- Brand Column -->
+            <div class="md:col-span-5 space-y-4 min-w-0">
+                <div class="flex items-start sm:items-center gap-3">
+                    <img src="/images/resort-logo.png" alt="The River Valley Resort logo"
+                        class="w-12 h-12 sm:w-14 sm:h-14 shrink-0 object-contain">
+                    <div class="min-w-0">
+                        <div class="font-serif text-xl sm:text-2xl font-bold text-[#f4efe6] leading-snug">
+                            The River Valley Resort
+                        </div>
+                        <div class="flex flex-wrap items-center text-[#b6a00e] tracking-wider uppercase mt-0.5">
+                            <span class="text-xs break-all sm:break-normal">therivervalleyresort.com</span>
+                            <span class="text-[6px] px-2"><i class="fa fa-circle" aria-hidden="true"></i></span>
+                            <span class="text-xs">EST 2026</span>
+                        </div>
+                    </div>
+                </div>
+                <p class="text-sm text-[#f4efe6]/90 leading-relaxed max-w-sm">
+                    A tranquil boutique villa and homestay sanctuary in Kozhikode, Kerala. Listed on Booking.com as
+                    River Valley Home Stay.
+                </p>
+            </div>
+
+            <!-- Explore Column -->
+            <div class="md:col-span-3 space-y-3">
+                <h4 class="font-serif text-lg font-bold text-[#f4efe6]">Explore</h4>
+                <ul class="space-y-2 text-sm">
+                    <li>
+                        <a href="#about" class="inline-flex items-start gap-2.5 hover:text-[#b6a00e] transition-colors">
+                            <i class="fa fa-hand-o-right mt-1 text-[#b6a00e] shrink-0" aria-hidden="true"></i>
+                            <span>About the Sanctuary</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#accommodations" class="inline-flex items-start gap-2.5 hover:text-[#b6a00e] transition-colors">
+                            <i class="fa fa-hand-o-right mt-1 text-[#b6a00e] shrink-0" aria-hidden="true"></i>
+                            <span>Villas &amp; Rooms Portfolio</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#gallery" class="inline-flex items-start gap-2.5 hover:text-[#b6a00e] transition-colors">
+                            <i class="fa fa-hand-o-right mt-1 text-[#b6a00e] shrink-0" aria-hidden="true"></i>
+                            <span>Photo Gallery</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#surroundings" class="inline-flex items-start gap-2.5 hover:text-[#b6a00e] transition-colors">
+                            <i class="fa fa-hand-o-right mt-1 text-[#b6a00e] shrink-0" aria-hidden="true"></i>
+                            <span>Kozhikode Surroundings</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Contact Column -->
+            <div class="md:col-span-4 space-y-3">
+                <h4 class="font-serif text-lg font-bold text-[#f4efe6]">Direct Contact</h4>
+                <ul class="space-y-2.5 text-sm">
+                    <li class="flex items-start gap-2.5">
+                        <span class="mt-0.5 text-[1.05rem] text-[#b6a00e] shrink-0">
+                            <i class="fa fa-map-marker" aria-hidden="true"></i>
+                        </span>
+                        <span>Kozhikode (Calicut), Kerala, India</span>
+                    </li>
+                    <li>
+                        <a href="tel:+919633058444"
+                            class="inline-flex items-center gap-2.5 hover:text-[#b6a00e] transition-colors">
+                            <span class="text-[1.05rem] text-[#b6a00e] shrink-0">
+                                <i class="fa fa-volume-control-phone" aria-hidden="true"></i>
+                            </span>
+                            <span>+91 9633058444</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://wa.me/918095039999" target="_blank" rel="noopener noreferrer"
+                            class="inline-flex items-center gap-2.5 text-[#1ebe5d] hover:underline">
+                            <span class="text-[1.05rem] shrink-0">
+                                <i class="fa fa-whatsapp" aria-hidden="true"></i>
+                            </span>
+                            <span>WhatsApp Direct Concierge</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-[#f4efe6]/90 text-center sm:text-left">
+            <p>&copy; 2026 The River Valley Resort (therivervalleyresort.com). All rights reserved.</p>
+            <p class="flex flex-wrap items-center justify-center sm:justify-end gap-x-2 gap-y-1">
+                <span>Hospitality Portfolio</span>
+                <span class="text-[6px]"><i class="fa fa-circle" aria-hidden="true"></i></span>
+                <span>Direct Phone &amp; WhatsApp Inquiries</span>
+            </p>
+        </div>
+    </div>
+</footer>
+
+    <!-- model -->
+    <div id="galleryLightbox"
+        class="fixed inset-0 z-50 hidden items-center justify-center bg-[#182414]/90 backdrop-blur-sm p-4 sm:p-8"
+        role="dialog" aria-modal="true" aria-label="Image preview">
+        <button id="lightboxClose" type="button" aria-label="Close preview"
+            class="fixed top-5 right-5 z-10 w-10 h-10 rounded-full bg-[#f7f3ea]/20 hover:bg-[#f7f3ea]/30 text-[#f4efe6] flex items-center justify-center text-xl leading-none transition-colors">
+            &times;
+        </button>
+        <figure class="max-w-5xl w-full flex flex-col items-center">
+            <div class="w-full rounded-2xl overflow-hidden border border-[#f4efe6]/15 bg-[#23331C]/60 shadow-2xl">
+                <img id="lightboxImg" src="" alt="" class="w-full max-h-[78vh] object-contain mx-auto" />
+            </div>
+            <figcaption id="lightboxCaption"
+                class="mt-4 font-serif text-base sm:text-lg text-[#f4efe6] text-center tracking-wide"></figcaption>
+        </figure>
+    </div>
+
+
+    <!-- Multiple image slider show gallery -->
+    <div id="gallery-lightbox"
+        class="fixed inset-0 z-50 hidden bg-[#11180e]/95 backdrop-blur-md flex-col justify-between p-4 sm:p-6 text-[#f4efe6]"
+        role="dialog" aria-modal="true" aria-label="Full-screen photo slider">
+        <!-- Top bar -->
+        <div class="flex items-center justify-between gap-4">
+            <div>
+                <p id="lightbox-title" class="text-xs uppercase tracking-widest text-[#b6a00e]"></p>
+                <p id="lightbox-caption" class="font-serif text-lg sm:text-xl font-semibold"></p>
+            </div>
+            <div class="flex items-center gap-3">
+                <span id="lightbox-counter" class="text-sm text-[#f4efe6]/80">1 / 1</span>
+                <button type="button" id="lightbox-close"
+                    class="w-10 h-10 rounded-full bg-[#f7f3ea22] hover:bg-[#f7f3ea38] flex items-center justify-center"
+                    aria-label="Close gallery">
+                    <i class="fa fa-times" aria-hidden="true"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Main slide area -->
+        <div class="relative flex-1 flex items-center justify-center my-4 min-h-0">
+            <button type="button" id="lightbox-prev"
+                class="absolute left-2 sm:left-4 z-10 w-11 h-11 rounded-full bg-[#f7f3ea22] hover:bg-[#f7f3ea38] flex items-center justify-center"
+                aria-label="Previous image">
+                <i class="fa fa-chevron-left" aria-hidden="true"></i>
+            </button>
+
+            <img id="lightbox-img" src="" alt=""
+                class="max-h-full max-w-full object-contain rounded-2xl shadow-2xl select-none" />
+
+            <button type="button" id="lightbox-next"
+                class="absolute right-2 sm:right-4 z-10 w-11 h-11 rounded-full bg-[#f7f3ea22] hover:bg-[#f7f3ea38] flex items-center justify-center"
+                aria-label="Next image">
+                <i class="fa fa-chevron-right" aria-hidden="true"></i>
+            </button>
+        </div>
+
+        <!-- Thumbnail strip -->
+        <div id="lightbox-thumbs" class="flex items-center justify-center gap-2 overflow-x-auto pb-1"></div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@5.0.0/dist/flowbite.min.js"></script>
+    <script type="module" src="custom.js"></script>
+
+</body>
+
+</html>
